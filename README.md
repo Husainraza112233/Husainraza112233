@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Husain Raza 👋
 
-<!--
-**Husainraza112233/Husainraza112233** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Web Developer in Lahore — [husainrazaweb.com](https://husainrazaweb.com)**
 
-Here are some ideas to get you started:
+I build clean, responsive websites with code & creativity — React, Tailwind, and AI-powered apps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 **Portfolio & services:** https://husainrazaweb.com
+📍 Lahore, Pakistan
+
+## Featured projects
+
+- **ShopVenxta** — eCommerce project: https://husainrazaweb.com
+- **Portfolio** — https://husainrazaweb.com
+
+## Let's work together
+
+Need a professional website or web app? Visit https://husainrazaweb.com to get in touch.
